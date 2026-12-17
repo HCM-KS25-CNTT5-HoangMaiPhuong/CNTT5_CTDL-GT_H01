@@ -4,7 +4,7 @@
 - **Họ tên:Hoàng Mai Phương**
 - **Lớp:CNTT5**
 - **Link repository:https://github.com/HCM-KS25-CNTT5-HoangMaiPhuong/CNTT5_CTDL-GT_H01.git**
-- **Hệ điều hành (Windows/macOS):**
+- **Hệ điều hành (Windows/macOS):Windows**
 - **Phiên bản Python (gõ `python --version`):Python 3.14.5**
 
 ## 4.1. Phân tích độ phức tạp
