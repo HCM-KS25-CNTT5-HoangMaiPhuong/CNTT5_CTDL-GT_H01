@@ -19,24 +19,24 @@
 
 > Chấm trực tiếp trên file cleanpro/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [ ] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [x] enqueue
+- [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [x] size
 
 ## 4.3. Lịch nhận đồ có nút Hoàn tác
 
 > Chấm trực tiếp trên file cleanpro/lich_nhan.py.
 
-- [ ] huy_nhan
-- [ ] hoan_tac
+- [x] huy_nhan
+- [x] hoan_tac
 
 ## 4.4. Nút Làm lại
 
 > Chấm trực tiếp trên file cleanpro/lich_nhan.py.
 
-- [ ] hoan_tac đẩy thao tác vào _lam_lai
-- [ ] lam_lai
-- [ ] dat_nhan, huy_nhan xoá hết các thao tác chờ làm lại
+- [x] hoan_tac đẩy thao tác vào _lam_lai
+- [x] lam_lai
+- [x] dat_nhan, huy_nhan xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
