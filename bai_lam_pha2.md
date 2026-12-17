@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên:Hoàng Mai Phương**
 - **Lớp:CNTT5**
-- **Link repository:**
+- **Link repository:https://github.com/HCM-KS25-CNTT5-HoangMaiPhuong/CNTT5_CTDL-GT_H01.git**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
