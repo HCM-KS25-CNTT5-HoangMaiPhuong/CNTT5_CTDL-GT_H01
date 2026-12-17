@@ -5,7 +5,7 @@
 - **Lớp:CNTT5**
 - **Link repository:[https://github.com/HCM-KS25-CNTT5-HoangMaiPhuong/CNTT5_CTDL-GT_H01.git](https://github.com/HCM-KS25-CNTT5-HoangMaiPhuong/CNTT5_CTDL-GT_H01.git)**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** (EM DÁN LINK SHARE CUỘC TRÒ CHUYỆN VÀO ĐÂY)
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:https://share.gemini.google/bFyjfJ1bdcEl** 
 
 ## 4.6. Đơn giặt rời hàng chờ
 
@@ -49,19 +49,19 @@ TH4. Hàng DG-111, DG-222; gọi roi_hang("DG-999") (không có trong hàng)
    roi_hang trả False; to_list() = ['DG-111', 'DG-222']; size() = 2; head is None: False; tail is None: False
 ```
 
-| Trường hợp | Đúng/Sai so với Mục 4.6 | Nếu Sai: chỗ sai |
-|---|---|---|
-| TH1. Hàng rỗng | Đúng | |
-| TH2. Hàng chỉ có 1 đơn giặt, đơn giặt đó rời hàng | Đúng | |
-| TH3. Đơn giặt cuối rời hàng, sau đó thêm 1 đơn giặt mới | Đúng | |
-| TH4. Mã đơn giặt không có trong hàng | Đúng | |
+| Trường hợp                                              | Đúng/Sai so với Mục 4.6 | Nếu Sai: chỗ sai |
+| ------------------------------------------------------- | ----------------------- | ---------------- |
+| TH1. Hàng rỗng                                          | Đúng                    |                  |
+| TH2. Hàng chỉ có 1 đơn giặt, đơn giặt đó rời hàng       | Đúng                    |                  |
+| TH3. Đơn giặt cuối rời hàng, sau đó thêm 1 đơn giặt mới | Đúng                    |                  |
+| TH4. Mã đơn giặt không có trong hàng                    | Đúng                    |                  |
 
 ### b) Độ phức tạp của roi_hang
 
-| Bước | Độ phức tạp (xấu nhất) | Lý do (một câu) |
-|---|---|---|
-| Tìm node có giá trị value | O(n) | Trong trường hợp xấu nhất (đơn giặt ở cuối hàng hoặc không có trong hàng), phải duyệt tuyến tính qua toàn bộ n node từ đầu đến cuối hàng. |
-| Gỡ node khỏi hàng (đã biết node đó và node đứng trước) | O(1) | Chỉ cần cập nhật một số cố định các con trỏ (head, tail, prev.next) và giảm _size đi 1, không phụ thuộc vào n. |
+| Bước                                                   | Độ phức tạp (xấu nhất) | Lý do (một câu)                                                                                                                           |
+| ------------------------------------------------------ | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Tìm node có giá trị value                              | O(n)                   | Trong trường hợp xấu nhất (đơn giặt ở cuối hàng hoặc không có trong hàng), phải duyệt tuyến tính qua toàn bộ n node từ đầu đến cuối hàng. |
+| Gỡ node khỏi hàng (đã biết node đó và node đứng trước) | O(1)                   | Chỉ cần cập nhật một số cố định các con trỏ (head, tail, prev.next) và giảm _size đi 1, không phụ thuộc vào n.                            |
 
 Đổi sang danh sách liên kết đôi, độ phức tạp của cả roi_hang có giảm không? Vì sao?
 
