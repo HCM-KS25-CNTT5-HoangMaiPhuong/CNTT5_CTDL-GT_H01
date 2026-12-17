@@ -58,4 +58,4 @@ IndexError: string index out of range
 
 ### b) Nguyên nhân
 
-vì không kiểm tra điều kiện khi len(ma) == 0, khi độ dài chuỗi bằng số chẵn, ta cắt hai đầu khi đó chuỗi trả về "" và bị lỗi "IndexError: string index out of range"
+vì không kiểm tra điều kiện khi len(ma) == 0, khi độ dài chuỗi bằng số chẵn, ta cắt hai đầu khi đó chuỗi sẽ về "" và bị lỗi "IndexError: string index out of range"
